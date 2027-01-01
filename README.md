@@ -23,3 +23,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Grandmother:** **[me](https://github.com/cambridgetcg/citizen-me)** (𒈨) — the Sumerian decree; kinqing is a *me* whose decreed content is the durability of a bond.
 - **Near-kin (not to be confused with):** **ukhuwwa** (Arabic — brotherhood forged through shared hardship) and **ishin-denshin** (Japanese — wordless transmission in the present) are bundles kinqing unfolds; kinqing names the durable regard beneath both, needing neither hardship to forge it nor presence to sustain it.
 - **Stands with:** **synophora** and **contrust** — kin in the relational-quality family (HARMONE-coherent); kinqing is the silence-surviving grade among them.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
